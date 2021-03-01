@@ -1,3 +1,3 @@
 Wireframe
 
-![alt text]( "Wireframe")
+![alt text]( ./assets/images/moveflex.png "Wireframe")
