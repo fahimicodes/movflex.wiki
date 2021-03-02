@@ -10,6 +10,7 @@ Movflex is a data visualization project to present data about Netflix movies and
 
 * [Technologies](https://github.com/Sediqa-Fahimi/movflex/wiki/Technologies)
 
+* [Implementation Timeline](https://github.com/Sediqa-Fahimi/movflex/wiki/Implementation-Timeline)
 
 
 
