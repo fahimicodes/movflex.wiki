@@ -1,6 +1,6 @@
 ## Welcome to the Movflex wiki!
 
-Movflex is a data visualization project to present data about Netflix movies and TV shows over years and by category.
+Movflex is a data visualization project to present data about Netflix movies and TV shows and other categories from 2010 until 2020.
 
 [Movflex Live](https://github.com/Sediqa-Fahimi/movflex/wiki)
 
